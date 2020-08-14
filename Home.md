@@ -1,9 +1,9 @@
 Welcome to the pizzaServer wiki!
 
-firs step
+- firs step
 
 npm install express mysql
 
-second step
+- second step
 
 npm install nodemon -D
